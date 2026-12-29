@@ -80,13 +80,13 @@
 
 
   <ItemGroup>
-    <PackageReference Include="DataJuggler.BlazorStyled" Version="10.0.0" />
-    <PackageReference Include="DataJuggler.NET.Data" Version="11.0.0" />
+    <PackageReference Include="DataJuggler.BlazorStyled" Version="11.0.0" />
+    <PackageReference Include="DataJuggler.NET.Data" Version="11.0.3" />
     <PackageReference Include="DataJuggler.UltimateHelper" Version="11.0.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Components" Version="11.0.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.14" />
-    <PackageReference Include="System.Security.Cryptography.Xml" Version="11.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Components" Version="11.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.15" />
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <None Update="README.md">

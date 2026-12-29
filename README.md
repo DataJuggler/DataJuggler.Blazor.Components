@@ -5,6 +5,8 @@ Please take 1 minute and leave a star: https://github.com/DataJuggler/DataJuggle
 
 # Updates
 
+12.29.2026: Updated DataTier.NET.Data
+
 11.15.2026: ComboBox now lines up with TextBoxComponent out of the box.
 New Init defaults for height, button, list position and font size.
 GlobalDefaults.Column1Width changed from 100 to 140.
